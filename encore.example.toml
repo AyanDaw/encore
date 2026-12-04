@@ -1,0 +1,4 @@
+# encore.toml
+port = 4696                             # Write your preffered port
+library_dirs = ["/home/YourName/Music"]     # Add as you want, a list, so you can add more
+work_dir = "/home/YourName/encore-work"     # Add as you want
